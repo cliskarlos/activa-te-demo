@@ -1,0 +1,17 @@
+{
+  "name": "ACTIVA-TE · prototipo",
+  "short_name": "ACTIVA-TE",
+  "description": "Prototipo sin validar de feedback de ejercicio funcional. No usar con pacientes.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
